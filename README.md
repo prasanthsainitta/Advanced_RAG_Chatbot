@@ -37,10 +37,10 @@ Dataset: `evaluation/test_dataset.json`, labelled by hand against real chunk IDs
 
 | Method | Recall@5 | Recall@10 | MRR |
 |---|---|---|---|
-| Dense | _fill in_ | _fill in_ | _fill in_ |
-| BM25 | _fill in_ | _fill in_ | _fill in_ |
-| Hybrid (RRF) | _fill in_ | _fill in_ | _fill in_ |
-| Hybrid + Reranker | _fill in_ | _fill in_ | _fill in_ |
+| Dense | |  |  |
+| BM25 |  |  |  |
+| Hybrid (RRF) |  | |  |
+| Hybrid + Reranker | | | |
 
 Run `python -m evaluation.run_evaluation` to reproduce these numbers.
 The CSV report is written to `evaluation/reports/`.
