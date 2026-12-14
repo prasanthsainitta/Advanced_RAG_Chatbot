@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data (never publish private documents or vector DB)
+chroma_db/
+temp/
+data/uploads/
+*.pdf
+!data/sample_documents/*.pdf
+
+# Evaluation outputs
+evaluation/reports/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
